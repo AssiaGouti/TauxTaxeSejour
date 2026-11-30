@@ -1,8 +1,8 @@
 
-package com.example.Locale.service;
+package com.example.tax.service;
 
-import com.example.Locale.dao.LocaleDao;
-import com.example.Locale.entity.Locale;
+import com.example.tax.dao.LocaleDao;
+import com.example.tax.entity.Locale;
 import org.springframework.stereotype.Service;
 
 import java.util.List;

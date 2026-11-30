@@ -1,4 +1,4 @@
-package com.example.taxesejour.entity;
+package com.example.tax.entity;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;

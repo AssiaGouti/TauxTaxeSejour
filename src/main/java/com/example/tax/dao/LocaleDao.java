@@ -1,7 +1,7 @@
-package com.example.Locale.dao;
+package com.example.tax.dao;
 
 
-import com.example.Locale.entity.Locale;
+import com.example.tax.entity.Locale;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

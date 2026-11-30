@@ -1,6 +1,6 @@
-package com.example.taxesejour.dao;
+package com.example.tax.dao;
 
-import com.example.taxesejour.entity.TauxTaxeSejour;
+import com.example.tax.entity.TauxTaxeSejour;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

@@ -1,7 +1,7 @@
-package com.example.taxesejour.service;
+package com.example.tax.service;
 
-import com.example.taxesejour.dao.TauxTaxeSejourDao;
-import com.example.taxesejour.entity.TauxTaxeSejour;
+import com.example.tax.dao.TauxTaxeSejourDao;
+import com.example.tax.entity.TauxTaxeSejour;
 
 import org.springframework.stereotype.Service;
 
