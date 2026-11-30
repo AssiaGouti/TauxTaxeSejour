@@ -1,24 +1,36 @@
 package com.example.taxesejour.entity;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.Id;
-
-
+import jakarta.persistence.*;
 
 @Entity
 public class TauxTaxeSejour {
 
     @Id
-    @GeneratedValue
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
+
     private String reference;
+
     private String libelle;
-    private String categorieTerrain;
+
+    @ManyToOne
+
+    private CategorieTerrain categorieTerrain;
 
 
+    public TauxTaxeSejour() {
+    }
 
-    public String getReference(){
+
+    public Long getId() {
+        return id;
+    }
+
+    public void setId(Long id) {
+        this.id = id;
+    }
+
+    public String getReference() {
         return reference;
     }
 
@@ -34,11 +46,11 @@ public class TauxTaxeSejour {
         this.libelle = libelle;
     }
 
-    public String getCategorieTerrain() {
+    public CategorieTerrain getCategorieTerrain() {
         return categorieTerrain;
     }
 
-    public void setCategorieTerrain(String categorieTerrain) {
+    public void setCategorieTerrain(CategorieTerrain categorieTerrain) {
         this.categorieTerrain = categorieTerrain;
     }
 }

@@ -1,4 +1,3 @@
-
 <?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -18,7 +17,7 @@
     <version>0.0.1-SNAPSHOT</version>
 
     <name>taxe_sejour</name>
-    <description>Gestion de la taxe de séjour</description>
+    <description>Gestion de la taxe de sÃƒÆ’Ã‚Â©jour</description>
 
     <properties>
         <java.version>17</java.version>
@@ -61,6 +60,9 @@
             <plugin>
                 <groupId>org.springframework.boot</groupId>
                 <artifactId>spring-boot-maven-plugin</artifactId>
+                <configuration>
+                    <mainClass>com.example.taxesejour.DemoApplication</mainClass>
+                </configuration>
             </plugin>
         </plugins>
     </build>
