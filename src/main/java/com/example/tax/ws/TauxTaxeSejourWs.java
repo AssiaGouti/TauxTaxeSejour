@@ -1,7 +1,7 @@
-package com.example.taxesejour.ws;
+package com.example.tax.ws;
 
-import com.example.taxesejour.entity.TauxTaxeSejour;
-import com.example.taxesejour.service.TauxTaxeSejourService;
+import com.example.tax.entity.TauxTaxeSejour;
+import com.example.tax.service.TauxTaxeSejourService;
 
 import org.springframework.web.bind.annotation.*;
 import org.springframework.http.ResponseEntity;

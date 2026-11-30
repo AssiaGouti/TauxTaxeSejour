@@ -1,8 +1,8 @@
-package com.example.Locale.ws;
+package com.example.tax.ws;
 
 
-import com.example.Locale.entity.Locale;
-import com.example.Locale.service.LocaleService;
+import com.example.tax.entity.Locale;
+import com.example.tax.service.LocaleService;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
